@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/duynab/Opt/bench_openvino_qwen35.py", line 112, in <module>
+    main()
+  File "/home/duynab/Opt/bench_openvino_qwen35.py", line 64, in main
+    pipe = ov_genai.VLMPipeline(
+           ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Check 'embedder == nullptr' failed at /home/jenkins/agent/workspace/private-ci/ie/build-linux-manylinux_2_28/b/repos/openvino.genai/src/cpp/src/continuous_batching/pipeline.cpp:176:
+Speculative decoding is not supported for models with embeddings
+

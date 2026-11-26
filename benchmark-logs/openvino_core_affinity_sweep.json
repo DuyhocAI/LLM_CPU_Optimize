@@ -1,0 +1,43 @@
+{
+  "machine": "Intel Core i5-13500, 16 GB single DIMM; Ubuntu 24.04",
+  "prompt_file": "benchmark_general_prompt.txt",
+  "prompt_tokens": 160,
+  "method": "OpenVINO GenAI; 128 output tokens; greedy; 6 inference threads; MTP2; warm-up 8 tokens where stated",
+  "measurements": [
+    {
+      "model": "Qwen3.5-9B INT4",
+      "affinity": "unrestricted/default",
+      "tok_s": [
+        11.02,
+        11.19
+      ]
+    },
+    {
+      "model": "Qwen3.5-9B INT4",
+      "affinity": "taskset CPUs 0,2,4,6,8,10; six P-core primary SMT threads",
+      "tok_s": [
+        9.34,
+        10.6,
+        10.26
+      ]
+    },
+    {
+      "model": "Qwen3.5-9B INT4",
+      "affinity": "OpenVINO PCORE_ONLY; hyper-threading disabled",
+      "tok_s": [
+        10.81,
+        10.3,
+        10.71
+      ]
+    },
+    {
+      "model": "Qwen3.5-4B INT4",
+      "affinity": "OpenVINO PCORE_ONLY; hyper-threading disabled",
+      "tok_s": [
+        15.43,
+        16.21,
+        16.3
+      ]
+    }
+  ]
+}

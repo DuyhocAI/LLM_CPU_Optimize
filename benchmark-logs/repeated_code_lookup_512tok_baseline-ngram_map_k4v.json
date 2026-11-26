@@ -1,0 +1,36 @@
+[
+  {
+    "variant": "baseline",
+    "repetition": 1,
+    "prompt_tokens": 400,
+    "generated_tokens": 512,
+    "tokens_per_second": 7.32
+  },
+  {
+    "variant": "ngram_map_k4v",
+    "repetition": 1,
+    "prompt_tokens": 400,
+    "generated_tokens": 512,
+    "tokens_per_second": 27.0,
+    "accepted_draft_tokens": 507,
+    "draft_tokens": 507
+  },
+  {
+    "variant": "ngram_map_k4v",
+    "repetition": 2,
+    "prompt_tokens": 400,
+    "generated_tokens": 512,
+    "tokens_per_second": 25.56,
+    "accepted_draft_tokens": 506,
+    "draft_tokens": 506
+  },
+  {
+    "variant": "ngram_map_k4v",
+    "repetition": 3,
+    "prompt_tokens": 400,
+    "generated_tokens": 512,
+    "tokens_per_second": 28.38,
+    "accepted_draft_tokens": 506,
+    "draft_tokens": 506
+  }
+]

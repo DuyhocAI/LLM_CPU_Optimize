@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Qwen3.5-4B-CompactVN-MTP2",
+    "skipped": false,
+    "passed": 6,
+    "total": 8,
+    "avg_tps": 20.41,
+    "avg_wall_s": 11.93,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 15.89,
+        "tps": 17.08,
+        "tokens": 172,
+        "temp_c": 88.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 8.63,
+        "tps": 22.44,
+        "tokens": 147,
+        "temp_c": 98.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 15.03,
+        "tps": 19.43,
+        "tokens": 258,
+        "temp_c": 88.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 24.43,
+        "tps": 22.44,
+        "tokens": 512,
+        "temp_c": 89.0,
+        "detail": "raw=lest multiple of 5 $\\ge 100$ is 100 ($5 \\times 20$).\nThe largest multiple of 5 $\\le 999$ is 995 ($5 \\times 199$).\nNumber"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 7.88,
+        "tps": 23.45,
+        "tokens": 118,
+        "temp_c": 89.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 370000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 5.31,
+        "tps": 22.17,
+        "tokens": 43,
+        "temp_c": 86.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 13.5,
+        "tps": 20.31,
+        "tokens": 220,
+        "temp_c": 87.0,
+        "detail": "raw= 5. Tuy nhiên, đề bài nói \"không đứng cuối hàng\", nếu Chi đứng vị trí 5 thì đúng là cuối hàng. Có sự"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 4.76,
+        "tps": 15.95,
+        "tokens": 15,
+        "temp_c": 86.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Qwen3.5-9B-CompactVN-MTP2",
+    "skipped": false,
+    "passed": 5,
+    "total": 8,
+    "avg_tps": 12.75,
+    "avg_wall_s": 21.2,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 33.57,
+        "tps": 12.53,
+        "tokens": 209,
+        "temp_c": 85.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 16.35,
+        "tps": 15.73,
+        "tokens": 211,
+        "temp_c": 87.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 28.06,
+        "tps": 14.67,
+        "tokens": 369,
+        "temp_c": 88.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 37.81,
+        "tps": 14.13,
+        "tokens": 512,
+        "temp_c": 88.0,
+        "detail": "raw=, 999]$ are $3 \\times 34$ ($102$) up to $3 \\times 333$ ($999$).\nCount $= \\lfloor \\frac{999}{3} \\rfloor - \\lfloor \\frac{9"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": true,
+        "wall_s": 12.31,
+        "tps": 14.96,
+        "tokens": 118,
+        "temp_c": 88.0,
+        "detail": "{\"customer\": \"Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 490000, \"u"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 12.61,
+        "tps": 9.86,
+        "tokens": 62,
+        "temp_c": 89.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 2, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 21.28,
+        "tps": 12.41,
+        "tokens": 220,
+        "temp_c": 90.0,
+        "detail": "raw=5. Vì Chi không được đứng cuối hàng (vị trí 5), nên Chi buộc phải đứng ở vị trí 4.\n    *   Vị trí 4:"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 7.63,
+        "tps": 7.68,
+        "tokens": 15,
+        "temp_c": 87.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  }
+]

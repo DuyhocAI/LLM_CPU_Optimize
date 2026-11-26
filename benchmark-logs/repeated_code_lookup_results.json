@@ -1,0 +1,11 @@
+[
+  {
+    "variant": "baseline",
+    "repetition": 1,
+    "prompt_tokens": 400,
+    "generated_tokens": 512,
+    "tokens_per_second": 7.319564568700889,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  }
+]

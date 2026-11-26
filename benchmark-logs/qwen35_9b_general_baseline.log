@@ -1,0 +1,46 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-1f8baae
+model      : /home/duynab/.cache/huggingface/hub/models--bartowski--Qwen_Qwen3.5-9B-GGUF/snapshots/182be2fd6c7bc44887d88a91cb03ff009cc9f549/Qwen_Qwen3.5-9B-Q4_0.gguf
+ftype      : Q4_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Tôi có một thư mục gồm khoảng 50.000 tài liệu tiếng Việt và muốn xây dựng công cụ tìm kiếm tài liệu chạy hoàn toàn offline trên máy cá nhân. Hãy đề xuất một thiết kế thực tế gồm các bước chuẩn hóa và chia đoạn văn bản, cách tạo chỉ mục từ khóa và vector, cách kết hợp hai kiểu tìm kiếm, cách xếp hạng kết quả và cách đưa các đoạn liên quan vào prompt của mô hình. Nêu rõ những g� ... (truncated)
+
+[Start thinking]
+
+Here's a thinking process that leads to the suggested solution:
+
+1.  **Analyze the Request:**
+    *   **Goal:** Build an offline document search tool for a folder containing ~50,000 Vietnamese documents.
+    *   **Requirements:**
+        *   Practical design (realistic for a personal machine).
+        *   Text normalization & chunking steps.
+        *   Keyword & Vector indexing.
+        *   Combining search methods (Hybrid Search).
+        *   Ranking results.
+        *   Retrieving relevant chunks for RAG (Retrieval-Augmented Generation
+
+[ Prompt: 31.1 t/s | Generation: 7.4 t/s ]
+
+
+Exiting...

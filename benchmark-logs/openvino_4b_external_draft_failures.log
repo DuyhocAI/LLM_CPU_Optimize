@@ -1,0 +1,23 @@
+OpenVINO GenAI external draft investigation (CPU, OpenVINO GenAI 2026.4.1.0)
+Target: models/openvino-qwen35-4b-int4, Qwen3.5-4B INT4
+Draft: OpenVINO/Qwen3.5-0.8B-int4-ov
+
+Attempt 1: pass the official 0.8B OpenVINO export directory to draft_model().
+Result: incompatible MTP sidecar was auto-detected. MatMul had target hidden size 2560 and draft MTP hidden size 1024.
+Error: Incompatible MatMul matrix dimension. First input dimension=1024 ... second input dimension=2560.
+
+Attempt 2: make a draft-only copy without openvino_mtp_model.xml/.bin.
+Result: draft_model() expects openvino_model.xml and failed to open the export's openvino_language_model.xml.
+Test adaptation: added local symlinks named openvino_model.xml/.bin to openvino_language_model.xml/.bin.
+
+Attempt 3: use the 0.8B model as a separate draft for the original 4B VLMPipeline.
+Result: OpenVINO GenAI rejects the combination because the target model is recognized as a model with embeddings.
+Error: Speculative decoding is not supported for models with embeddings.
+
+Attempt 4: compose openvino_text_embeddings_model and openvino_language_model into a text-only IR with input_ids,
+then invoke LLMPipeline. Model composition serialized successfully, but generation failed because Qwen3.5 position_ids
+shape [4, batch, sequence] is incompatible with the generic LLMPipeline position_ids input shape.
+Error: ParameterMismatch: descriptor shape {4, 0 - ?} is incompatible with provided dimensions {15}.
+
+No external-draft throughput result was produced. The baseline remains the prior 4B INT4 + built-in MTP1 result
+of 16.63 tok/s. The experiments and generated copies are not evidence of an acceleration.

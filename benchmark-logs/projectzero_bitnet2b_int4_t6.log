@@ -1,0 +1,50 @@
+[1/4] Opening model file...
+[2/4] Loading weights...
+[3/4] Preparing runtime...
+[4/4] Ready.
+####  ####   ###    ### #####  #### #####     ##### ##### ####   ### 
+#  #  #  #  #   #    #  #     #       #          #  #     #  #  #   #
+####  ####  #   #    #  ###   #       #         #   ###   ####  #   #
+#     # #   #   # #  #  #     #       #        #    #     # #   #   #
+#     #  #   ###   ##   #####  ####   #       ##### ##### #  #   ### 
+Project Zero Engine 0817f96 — Auto-Tuned Hardware
+SIMD: avx2 (calibrated optimal)
+Classifier: INT4 (user-selected)
+┌─────────────────────────────────────────────────────┐
+│          Hardware Profile (auto-detected)           │
+├─────────────────────────────────────────────────────┤
+│ SIMD backend  : AVX-VNNI                           │
+│ Cores         : 14 physical / 20 logical            │
+│ Threads       : 10                                 │
+│ L2 cache      : 1280   KiB per core                 │
+│ L3 cache      : 24     MiB shared                   │
+│ Free RAM      : 9173   MiB                          │
+│ DRAM bandwidth: 43.7   GB/s (measured)              │
+├─────────────────────────────────────────────────────┤
+│ Classifier    : INT4 (0.5 byte/weight)             │
+│ Prefetch rows : 32                                 │
+│ Model in L3   : no                                 │
+│ Data/token    : 680    MB (pre-load est.)           │
+│ Ceiling       : 61.3   tok/s (at 100% BW)          │
+└─────────────────────────────────────────────────────┘
+Active: 6 threads | AVX-VNNI | INT4 cls | 10T | 43.7 GB/s | ceiling 61 tok/s
+Model format: native ternary
+Model Configuration:
+  dim:        2560
+  hidden_dim: 6912
+  n_layers:   30
+  n_heads:    20
+  n_kv_heads: 5
+  vocab_size: 128256
+  seq_len:    4096
+  act_type:   1 (ReLU2)
+  rope_theta: 500000.0
+  head_dim:   128
+  kv_dim:     640
+[profile] Data/token (loaded model): 655 MB -> ceiling 63.6 tok/s at 43.7 GB/s
+KV Strategy: Quantized I8, max context: 4096 tokens
+
+ voi. Câu. Câu. Câu. Câu. Câu. Câu. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. Cua. C
+[gen] 13.59 tok/s (129 tokens)
+
+

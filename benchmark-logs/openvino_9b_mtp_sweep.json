@@ -1,0 +1,63 @@
+{
+  "model": "Qwen3.5-9B INT4 OpenVINO GenAI",
+  "threads": 6,
+  "prompt_tokens": 160,
+  "generated_tokens_per_run": 128,
+  "warmup_tokens": 8,
+  "do_sample": false,
+  "initial_sweep": {
+    "1": {
+      "throughput_tok_s": [
+        10.97,
+        10.9
+      ],
+      "mean_tok_s": 10.935,
+      "draft_accepted": 59,
+      "draft_candidates": 67
+    },
+    "2": {
+      "throughput_tok_s": [
+        10.77,
+        10.87
+      ],
+      "mean_tok_s": 10.82,
+      "draft_accepted": 73,
+      "draft_candidates": 105
+    },
+    "3": {
+      "throughput_tok_s": [
+        10.89,
+        10.4
+      ],
+      "mean_tok_s": 10.645,
+      "draft_accepted": 81,
+      "draft_candidates": 135
+    },
+    "4": {
+      "throughput_tok_s": [
+        9.32,
+        9.75
+      ],
+      "mean_tok_s": 9.535,
+      "draft_accepted": 85,
+      "draft_candidates": 162
+    }
+  },
+  "balanced_followup": {
+    "log": "openvino_9b_mtp12_balanced.log",
+    "throughput_tok_s": {
+      "1": [
+        10.24,
+        9.64,
+        10.46,
+        10.26
+      ],
+      "2": [
+        10.27,
+        10.38,
+        10.33,
+        10.19
+      ]
+    }
+  }
+}

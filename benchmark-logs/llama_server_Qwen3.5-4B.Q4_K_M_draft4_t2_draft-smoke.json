@@ -1,0 +1,13 @@
+[
+  {
+    "variant": "draft4_t2_draft-smoke",
+    "repetition": 1,
+    "model": "/home/duynab/Opt/models/qwen35-4b-mtp-gguf/Qwen3.5-4B.Q4_K_M.gguf",
+    "draft_model": "/home/duynab/Opt/models/qwen35-0.8b-gguf/Qwen3.5-0.8B.Q4_K_M.gguf",
+    "prompt_tokens": 151,
+    "generated_tokens": 64,
+    "tokens_per_second": 10.23830549868511,
+    "draft_tokens": 63,
+    "accepted_draft_tokens": 38
+  }
+]

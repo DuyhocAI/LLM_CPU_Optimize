@@ -1,0 +1,9 @@
+device=GPU (Intel UHD Graphics 770)
+model=Qwen3.5-9B OpenVINO INT4
+prompt=benchmark_general_prompt.txt (160 tokens)
+warmup_tokens=16
+generated_tokens=128
+assistant_tokens=0
+repetitions=2
+run=1 throughput_tok_s=8.00 ttft_ms=4643.16 tpot_ms=125.04
+run=2 throughput_tok_s=7.95 ttft_ms=4569.90 tpot_ms=125.86

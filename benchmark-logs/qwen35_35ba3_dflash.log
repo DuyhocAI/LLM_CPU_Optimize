@@ -1,0 +1,97 @@
+=== baseline ===
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-1f8baae
+model      : /home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/snapshots/ad96905ccf629dd4314ed94ff4de96f143099815/Qwen3.5-35B-A3B.i1-IQ2_XS.gguf
+ftype      : IQ2_XS - 2.3125 bpw
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Read the notes below. Then explain how memory bandwidth affects token generation in a clear answer.
+
+A local language model generates one token at a time. The processor reads model weights from memory, uses the prompt and attention cache, and predicts the next token. CPU threads can help, but more threads do not always improve generation because cores share memory bandwidth and compete for cache. A local language model generates one token at a time. The processor reads model weights from memory, ... (truncated)
+
+[Start thinking]
+
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Input: A text that is heavily repetitive (the same paragraph repeated multiple times).
+    *   Task: Explain how memory bandwidth affects token generation in a clear answer.
+    *   Constraint: Explain the main point in about 120 words.
+    *   Context: The provided text describes local language model inference (generating one token at a time), mentions processor threads, memory bandwidth, and cache competition.
+
+2.  **Analyze the Input Text:**
+    *   The text is essentially the same paragraph repeated many times
+
+[ Prompt: 45.7 t/s | Generation: 10.2 t/s ]
+
+
+Exiting...
+=== dflash nmax4 ===
+
+
+Loading model... |-\|/0.07.042.807 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-1f8baae
+model      : /home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/snapshots/ad96905ccf629dd4314ed94ff4de96f143099815/Qwen3.5-35B-A3B.i1-IQ2_XS.gguf
+ftype      : IQ2_XS - 2.3125 bpw
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Read the notes below. Then explain how memory bandwidth affects token generation in a clear answer.
+
+A local language model generates one token at a time. The processor reads model weights from memory, uses the prompt and attention cache, and predicts the next token. CPU threads can help, but more threads do not always improve generation because cores share memory bandwidth and compete for cache. A local language model generates one token at a time. The processor reads model weights from memory, ... (truncated)
+
+[Start thinking]
+
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Input: Notes describing a local language model's operation (generating one token at a time, reading weights from memory, etc.) and a specific note about CPU threads and memory bandwidth.
+    *   Task: Explain how memory bandwidth affects token generation.
+    *   Constraint: Clear answer, about 120 words.
+
+2.  **Analyze the Notes:**
+    *   The text is extremely repetitive (same paragraph repeated 7 times).
+    *   Key concepts: Local language model, token-by-token generation, processor
+
+[ Prompt: 44.9 t/s | Generation: 6.4 t/s ]
+
+
+Exiting...

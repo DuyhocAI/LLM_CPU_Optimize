@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Qwen3.5-4B-Compact48k-MTP2",
+    "skipped": false,
+    "passed": 2,
+    "total": 8,
+    "avg_tps": 22.5,
+    "avg_wall_s": 12.34,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": false,
+        "wall_s": 16.16,
+        "tps": 21.99,
+        "tokens": 256,
+        "temp_c": 89.0,
+        "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpy6o3ljvz.py\", line 24, in <module>\n    assert merge_intervals([]) == []\n           ^^^^^^^^^^^^^^^^^^^\n  File"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": false,
+        "wall_s": 11.69,
+        "tps": 21.76,
+        "tokens": 218,
+        "temp_c": 87.0,
+        "detail": "File \"/tmp/tmp_b_8ezdb.py\", line 25\n    self.cache.popitem(last=False))\n                                  ^\nSyntaxError: unmatched ')'"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 16.67,
+        "tps": 22.3,
+        "tokens": 325,
+        "temp_c": 88.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 22.03,
+        "tps": 24.73,
+        "tokens": 512,
+        "temp_c": 89.0,
+        "detail": "raw= $|B| = 180$.\n\nNow, find $|C|$. These are numbers in $S$ divisible by 15. Smallest is 105 ($15 \\times 7$), largest is 99"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 8.33,
+        "tps": 23.56,
+        "tokens": 122,
+        "temp_c": 96.0,
+        "detail": "{\"customer\": \"Anh Min\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"con chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 470"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 5.44,
+        "tps": 26.05,
+        "tokens": 57,
+        "temp_c": 88.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \" highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 14.24,
+        "tps": 19.46,
+        "tokens": 220,
+        "temp_c": 88.0,
+        "detail": "raw=, Bình (4), Chi (5). -> Bình đứng vị trí 4 (thỏa mãn điều kiện \"không đứng cuối\").\n-   Nếu Dũng đứng"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 4.12,
+        "tps": 20.14,
+        "tokens": 15,
+        "temp_c": 88.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Qwen3.5-9B-Compact48k-MTP2",
+    "skipped": false,
+    "passed": 3,
+    "total": 8,
+    "avg_tps": 14.81,
+    "avg_wall_s": 18.84,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": false,
+        "wall_s": 32.99,
+        "tps": 12.21,
+        "tokens": 223,
+        "temp_c": 87.0,
+        "detail": "File \"/tmp/tmp75_rjiqj.py\", line 25\n    `\n    ^\nSyntaxError: invalid syntax"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": false,
+        "wall_s": 15.95,
+        "tps": 15.9,
+        "tokens": 205,
+        "temp_c": 90.0,
+        "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpleiiaog1.py\", line 1, in <module>\n    python\nNameError: name 'python' is not defined"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 19.1,
+        "tps": 14.51,
+        "tokens": 239,
+        "temp_c": 87.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 35.04,
+        "tps": 15.6,
+        "tokens": 512,
+        "temp_c": 86.0,
+        "detail": "raw=restate: We want elements where ($x \\pmod 3 == 0$ OR $x \\pmod 5 == 0$) AND ($x \\pmod{15} \\neq 0$).\nThis is equivalent to"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": true,
+        "wall_s": 11.21,
+        "tps": 18.3,
+        "tokens": 121,
+        "temp_c": 89.0,
+        "detail": "{\"customer\": \"Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"con chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 490000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 8.82,
+        "tps": 17.51,
+        "tokens": 66,
+        "temp_c": 87.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"higest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 19.3,
+        "tps": 14.05,
+        "tokens": 220,
+        "temp_c": 88.0,
+        "detail": "raw=ều kiện 3).\n    *   Bình đang ở vị trí 3.\n    *   Người đứng saú Bình phải là vị trí 4 hoặc 5.\n    *"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 8.35,
+        "tps": 10.42,
+        "tokens": 15,
+        "temp_c": 87.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  }
+]

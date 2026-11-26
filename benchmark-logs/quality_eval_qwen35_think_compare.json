@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Qwen3.5-4B-OV-INT4-MTP1-NoThink",
+    "skipped": false,
+    "passed": 5,
+    "total": 8,
+    "avg_tps": 16.82,
+    "avg_wall_s": 13.23,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 14.53,
+        "tps": 16.63,
+        "tokens": 164,
+        "temp_c": 88.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 9.8,
+        "tps": 18.05,
+        "tokens": 147,
+        "temp_c": 91.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 15.94,
+        "tps": 16.35,
+        "tokens": 228,
+        "temp_c": 88.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 30.97,
+        "tps": 17.21,
+        "tokens": 512,
+        "temp_c": 88.0,
+        "detail": "raw=95 ($5 \\times 199$).\nNumber of terms: $\\frac{995 - 100}{5} + 1 = \\frac{895}{5} + 1 = 179 + 1 = 180$.\nAlternatively: $\\lf"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 9.97,
+        "tps": 17.13,
+        "tokens": 118,
+        "temp_c": 96.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 370000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 5.83,
+        "tps": 16.99,
+        "tokens": 43,
+        "temp_c": 87.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 14.65,
+        "tps": 16.06,
+        "tokens": 200,
+        "temp_c": 88.0,
+        "detail": "got=an"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 4.17,
+        "tps": 16.1,
+        "tokens": 15,
+        "temp_c": 87.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Qwen3.5-4B-OV-INT4-MTP1-Think",
+    "skipped": false,
+    "passed": 3,
+    "total": 8,
+    "avg_tps": 15.67,
+    "avg_wall_s": 58.31,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 43.7,
+        "tps": 16.41,
+        "tokens": 633,
+        "temp_c": 87.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": false,
+        "wall_s": 65.67,
+        "tps": 15.15,
+        "tokens": 960,
+        "temp_c": 88.0,
+        "detail": "File \"/tmp/tmpjhqyx65m.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 88.79,
+        "tps": 15.53,
+        "tokens": 1351,
+        "temp_c": 87.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 97.21,
+        "tps": 16.04,
+        "tokens": 1536,
+        "temp_c": 87.0,
+        "detail": "raw=+ |B| - |C|$.\nSo result = $(|A| + |B| - |C|) - |C| = |A| + |B| - 2|C|$.\nUsing the calculated values:\n$|A| = 300$.\n$|B| ="
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": true,
+        "wall_s": 51.96,
+        "tps": 15.7,
+        "tokens": 768,
+        "temp_c": 95.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 490000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 46.95,
+        "tps": 15.01,
+        "tokens": 660,
+        "temp_c": 87.0,
+        "detail": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 44.41,
+        "tps": 15.75,
+        "tokens": 660,
+        "temp_c": 87.0,
+        "detail": "raw=.\n        *   Chi after Bình: Yes (4 > 3). Chi not last: Yes (4 $\\neq$ 5).\n        *   Dũng after Hà"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 27.76,
+        "tps": 15.77,
+        "tokens": 384,
+        "temp_c": 88.0,
+        "detail": "direct calculation result before rounding, or 138 GB/s as the text says \"làm tròn 138 GB/s\". Given the format `<số> GB/s"
+      }
+    ]
+  },
+  {
+    "name": "Qwen3.5-9B-OV-INT4-MTP2-NoThink",
+    "skipped": false,
+    "passed": 7,
+    "total": 8,
+    "avg_tps": 10.81,
+    "avg_wall_s": 23.96,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 32.43,
+        "tps": 9.25,
+        "tokens": 185,
+        "temp_c": 90.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 20.93,
+        "tps": 12.16,
+        "tokens": 218,
+        "temp_c": 90.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": true,
+        "wall_s": 32.15,
+        "tps": 11.48,
+        "tokens": 335,
+        "temp_c": 86.0,
+        "detail": "got=90"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 50.3,
+        "tps": 10.53,
+        "tokens": 512,
+        "temp_c": 87.0,
+        "detail": "raw=rsection as the excluded part.\nActually, simpler logic:\nTotal satisfying \"Divisible by 3 or 5\" is $|A \\cup B| = |A| + |B"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": true,
+        "wall_s": 13.85,
+        "tps": 13.23,
+        "tokens": 118,
+        "temp_c": 96.0,
+        "detail": "{\"customer\": \"Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 490000, \"u"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 10.03,
+        "tps": 11.27,
+        "tokens": 62,
+        "temp_c": 86.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 24.9,
+        "tps": 10.45,
+        "tokens": 220,
+        "temp_c": 89.0,
+        "detail": "raw=, Chi không được đứng cuối hàng (vị trí 5), nên Chi buộc phải đứng ở vị trí 4.\n    *   Vị trí 4: Chi"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 7.13,
+        "tps": 8.08,
+        "tokens": 15,
+        "temp_c": 91.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  }
+]

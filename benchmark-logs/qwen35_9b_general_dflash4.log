@@ -1,0 +1,47 @@
+
+
+Loading model... |-\|/0.01.389.933 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-1f8baae
+model      : /home/duynab/.cache/huggingface/hub/models--bartowski--Qwen_Qwen3.5-9B-GGUF/snapshots/182be2fd6c7bc44887d88a91cb03ff009cc9f549/Qwen_Qwen3.5-9B-Q4_0.gguf
+ftype      : Q4_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Tôi có một thư mục gồm khoảng 50.000 tài liệu tiếng Việt và muốn xây dựng công cụ tìm kiếm tài liệu chạy hoàn toàn offline trên máy cá nhân. Hãy đề xuất một thiết kế thực tế gồm các bước chuẩn hóa và chia đoạn văn bản, cách tạo chỉ mục từ khóa và vector, cách kết hợp hai kiểu tìm kiếm, cách xếp hạng kết quả và cách đưa các đoạn liên quan vào prompt của mô hình. Nêu rõ những g� ... (truncated)
+
+[Start thinking]
+
+Here's a thinking process that leads to the suggested solution:
+
+1.  **Analyze the Request:**
+    *   **Goal:** Build an offline document search tool.
+    *   **Scale:** ~50,000 documents in a folder (Vietnamese language).
+    *   **Platform:** Personal computer (implies limited resources compared to enterprise, need optimization).
+    *   **Key Requirements:**
+        *   Document preprocessing (normalization, segmentation).
+        *   Indexing keywords and vectors (hybrid search).
+        *   Result ranking.
+        *   Retrieval Aug
+
+[ Prompt: 22.9 t/s | Generation: 6.7 t/s ]
+
+
+Exiting...

@@ -1,0 +1,11 @@
+Loaded openvino-qwen35-4b-compact-vn-en on CPU in 12.00s
+OpenVINO API listening on http://127.0.0.1:18099 (GET /health, POST /v1/chat/completions)
+[26/Nov/2026 13:43:36] "GET /health HTTP/1.1" 200 -
+[26/Nov/2026 13:43:52] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:44:00] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:44:15] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:44:40] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:44:48] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:44:53] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:45:06] "POST /v1/chat/completions HTTP/1.1" 200 -
+[26/Nov/2026 13:45:11] "POST /v1/chat/completions HTTP/1.1" 200 -

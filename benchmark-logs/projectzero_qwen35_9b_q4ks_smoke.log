@@ -1,0 +1,81 @@
+####  ####   ###    ### #####  #### #####     ##### ##### ####   ### 
+#  #  #  #  #   #    #  #     #       #          #  #     #  #  #   #
+####  ####  #   #    #  ###   #       #         #   ###   ####  #   #
+#     # #   #   # #  #  #     #       #        #    #     # #   #   #
+#     #  #   ###   ##   #####  ####   #       ##### ##### #  #   ### 
+Project Zero Engine 0817f96 — Auto-Tuned Hardware
+[Calibration] First run on this hardware — calibrating...
+┌──────────────────────────────────────────────────────────────────┐
+│  Auto-Calibration  —  first run, result cached for future use   │
+│  Re-triggers only when hardware changes.  ~40-60 seconds.       │
+├──────────────────────────────────────────────────────────────────┤
+│  Phase 1/2  SIMD backends at T=14  (thermal stabilisation)       │
+├──────────────────────────────────────────────────────────────────┤
+  scalar    bg:  1%  warmup[....] reps[.......]     7.4  [  6.3 –   8.3] tok/s  ← BEST
+  avx2      bg:  2%  warmup[.] reps[.......]    27.7  [ 27.5 –  27.8] tok/s  ← BEST
+├──────────────────────────────────────────────────────────────────┤
+│  Phase 2/2  Thread sweep  (backend: avx2      )                │
+├──────────────────────────────────────────────────────────────────┤
+  T=1   bg:  2%  warmup[.] reps[.....]     5.7  [  5.5 –   5.8] tok/s  ← PEAK
+  T=2   bg:  2%  warmup[.] reps[.....]    11.7  [ 10.8 –  11.9] tok/s  ← PEAK
+  T=3   bg:  6%  warmup[.] reps[.....]    15.7  [ 15.4 –  15.7] tok/s  ← PEAK
+  T=4   bg:  2%  warmup[.] reps[.....]    21.3  [ 21.2 –  21.4] tok/s  ← PEAK
+  T=5   bg:  2%  warmup[.] reps[.....]    25.2  [ 25.0 –  25.8] tok/s  ← PEAK
+  T=6   bg:  1%  warmup[.] reps[.....]    29.8  [ 15.3 –  30.1] tok/s  ← PEAK
+  T=7   bg:  2%  warmup[.] reps[.....]    14.4  [ 14.3 –  14.4] tok/s
+  T=8   bg:  1%  warmup[.] reps[.....]    16.3  [ 15.8 –  16.4] tok/s
+  T=9   bg:  1%  warmup[.] reps[.....]    18.0  [ 18.0 –  18.1] tok/s
+  T=10  bg:  1%  warmup[.] reps[.....]    19.3  [ 19.3 –  19.5] tok/s
+  T=11  bg:  2%  warmup[.] reps[.....]    21.5  [ 21.5 –  21.7] tok/s
+  T=12  bg:  1%  warmup[.] reps[.....]    23.0  [ 22.9 –  23.3] tok/s
+  T=13  bg:  4%  warmup[.] reps[.....]    24.7  [ 24.6 –  25.0] tok/s
+  T=14  bg:  6%  warmup[.] reps[.....]    24.7  [ 24.7 –  24.7] tok/s
+  T=15  bg:  1%  warmup[.] reps[.....]    26.6  [ 26.5 –  26.7] tok/s
+  T=16  bg:  6%  warmup[.] reps[.....]    28.2  [ 28.1 –  28.3] tok/s
+├──────────────────────────────────────────────────────────────────┤
+│  Result                                                          │
+│    SIMD      : avx2       ( 27.7 tok/s at T=14)                 │
+│    Threads   : T=6   ( 29.8 tok/s, swept T=1..16)           │
+│    Classifier: BF16 (default — full intelligence)               │
+│    Speed opt : --classifier auto-fast  (INT4, ~+70% est.)        │
+└──────────────────────────────────────────────────────────────────┘
+[1/4] Opening model file...
+[2/4] Loading weights...
+[gguf_loader] qwen35: 'blk.0.ffn_gate.weight' must be Q2_0 (got 12 'Q4_K')
+Failed to load GGUF weights.
+[Calibration] Saved to /home/duynab/.project-zero/calibration.bin
+SIMD: avx2 (calibrated optimal)
+Classifier: BF16 (user-selected)
+┌─────────────────────────────────────────────────────┐
+│          Hardware Profile (auto-detected)           │
+├─────────────────────────────────────────────────────┤
+│ SIMD backend  : AVX-VNNI                           │
+│ Cores         : 14 physical / 20 logical            │
+│ Threads       : 10                                 │
+│ L2 cache      : 1280   KiB per core                 │
+│ L3 cache      : 24     MiB shared                   │
+│ Free RAM      : 8540   MiB                          │
+│ DRAM bandwidth: 43.3   GB/s (measured)              │
+├─────────────────────────────────────────────────────┤
+│ Classifier    : BF16 (full precision)              │
+│ Prefetch rows : 32                                 │
+│ Model in L3   : no                                 │
+│ Data/token    : 1149   MB (pre-load est.)           │
+│ Ceiling       : 35.9   tok/s (at 100% BW)          │
+└─────────────────────────────────────────────────────┘
+Active: 6 threads | AVX-VNNI | BF16 cls | 10T | 43.3 GB/s | ceiling 36 tok/s
+Model format: GGUF
+Model Configuration:
+  dim:        4096
+  hidden_dim: 12288
+  n_layers:   32
+  n_heads:    16
+  n_kv_heads: 4
+  vocab_size: 248320
+  seq_len:    262144
+  act_type:   0 (SiLU)
+  rope_theta: 10000000.0
+  head_dim:   256
+  kv_dim:     1024
+[Qwen3.5/3.6] hybrid attention: full_attention_interval=4 attn_head_dim=256 attn_rope_dim=64 ssm(conv_kernel=4 group_count=16 inner_size=4096 state_size=128 time_step_rank=32)
+[MoE] Dense model (MoE disabled)

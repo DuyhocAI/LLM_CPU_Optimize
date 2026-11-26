@@ -1,0 +1,35 @@
+[
+  {
+    "variant": "baseline_mtp-gguf-baseline",
+    "repetition": 1,
+    "model": "/home/duynab/Opt/models/qwen35-4b-mtp-gguf/Qwen3.5-4B.Q4_K_M.gguf",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 12.995565953827471,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  },
+  {
+    "variant": "baseline_mtp-gguf-baseline",
+    "repetition": 2,
+    "model": "/home/duynab/Opt/models/qwen35-4b-mtp-gguf/Qwen3.5-4B.Q4_K_M.gguf",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 12.497951861235338,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  },
+  {
+    "variant": "baseline_mtp-gguf-baseline",
+    "repetition": 3,
+    "model": "/home/duynab/Opt/models/qwen35-4b-mtp-gguf/Qwen3.5-4B.Q4_K_M.gguf",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 12.23249837702679,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  }
+]

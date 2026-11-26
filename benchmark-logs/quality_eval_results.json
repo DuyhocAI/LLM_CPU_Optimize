@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Qwen3.5-4B-OV-INT4-MTP1-NoThink",
+    "skipped": false,
+    "passed": 4,
+    "total": 8,
+    "avg_tps": 16.52,
+    "avg_wall_s": 11.31,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 13.09,
+        "tps": 16.91,
+        "tokens": 164,
+        "temp_c": 89.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 9.54,
+        "tps": 17.84,
+        "tokens": 147,
+        "temp_c": 86.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": false,
+        "wall_s": 16.62,
+        "tps": 16.8,
+        "tokens": 256,
+        "temp_c": 91.0,
+        "detail": "raw=ight) \\times 1,5$$\n        $$W_1 = \\left(\\frac{2V + 3V}{12}\\right) \\times 1,5 = \\frac{5V}{12} \\times 1,5 = \\frac{7,5V}{1"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 15.72,
+        "tps": 17.15,
+        "tokens": 256,
+        "temp_c": 96.0,
+        "detail": "raw=le by 3 or 5\" corresponds to the set $A \\cup B$.\nThe condition \"but NOT divisible by 15\" means we want elements in $(A \\"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 9.36,
+        "tps": 17.87,
+        "tokens": 118,
+        "temp_c": 91.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 370000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 5.89,
+        "tps": 16.28,
+        "tokens": 43,
+        "temp_c": 88.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 15.2,
+        "tps": 15.54,
+        "tokens": 200,
+        "temp_c": 86.0,
+        "detail": "got=an"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 5.03,
+        "tps": 13.78,
+        "tokens": 15,
+        "temp_c": 85.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Phi-4-mini-Q4_K_M",
+    "skipped": false,
+    "passed": 3,
+    "total": 8,
+    "avg_tps": 14.61,
+    "avg_wall_s": 11.55,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 10.94,
+        "tps": 14.11,
+        "tokens": 140,
+        "temp_c": 88.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": false,
+        "wall_s": 25.01,
+        "tps": 13.41,
+        "tokens": 320,
+        "temp_c": 89.0,
+        "detail": "File \"/tmp/tmp32xt5un1.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": false,
+        "wall_s": 20.08,
+        "tps": 13.71,
+        "tokens": 256,
+        "temp_c": 91.0,
+        "detail": "raw=ớc chảy = (5/12) * 1,5 = 5/8 của vòi chảy.\n\n3. Xác định lượng nước còn lại cần chảy từ vòi B để đầy:\n   - Lượng nước còn"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 17.87,
+        "tps": 14.87,
+        "tokens": 256,
+        "temp_c": 90.0,
+        "detail": "raw=r \\(n\\):\n     \\[\n     999 = 102 + 3n - 3\n     \\]\n     \\[\n     999 = 99 + 3n\n     \\]\n     \\[\n     900 = 3n\n     \\]\n     \\"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 8.13,
+        "tps": 14.86,
+        "tokens": 96,
+        "temp_c": 89.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 430000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 5.03,
+        "tps": 15.23,
+        "tokens": 47,
+        "temp_c": 88.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 2, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E503\", \"E429\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 2.51,
+        "tps": 15.55,
+        "tokens": 13,
+        "temp_c": 89.0,
+        "detail": "got=chi"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 2.83,
+        "tps": 15.12,
+        "tokens": 11,
+        "temp_c": 88.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "MiniCPM3-4B-Q4_K_M",
+    "skipped": false,
+    "passed": 2,
+    "total": 8,
+    "avg_tps": 11.39,
+    "avg_wall_s": 19.97,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": false,
+        "wall_s": 22.87,
+        "tps": 12.16,
+        "tokens": 256,
+        "temp_c": 100.0,
+        "detail": "File \"/tmp/tmpsf8m1gr2.py\", line 1\n    Here's how you can implement this function:\n        ^\nSyntaxError: unterminated string literal (detected at line 1)"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": false,
+        "wall_s": 17.51,
+        "tps": 12.35,
+        "tokens": 195,
+        "temp_c": 96.0,
+        "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp8g8aq8fy.py\", line 24, in <module>\n    assert c.get(1) == 10\n           ^^^^^^^^^^^^^^\nAssertionError"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": false,
+        "wall_s": 27.16,
+        "tps": 10.73,
+        "tokens": 256,
+        "temp_c": 98.0,
+        "detail": "raw=n both hoses are open, the combined rate of flow:\n     \\[\n     \\text{Combined rate} = \\frac{1}{6} + \\frac{1}{4} = \\frac{"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 21.97,
+        "tps": 12.22,
+        "tokens": 256,
+        "temp_c": 98.0,
+        "detail": "raw=e divisible by 3 or 5 by adding the number of integers divisible by 3 and 5, and then subtracting the number of integers"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 28.68,
+        "tps": 10.35,
+        "tokens": 256,
+        "temp_c": 91.0,
+        "detail": "Expecting property name enclosed in double quotes: line 2 column 13 (char 14)"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 9.08,
+        "tps": 11.74,
+        "tokens": 62,
+        "temp_c": 90.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": false,
+        "wall_s": 23.45,
+        "tps": 10.91,
+        "tokens": 202,
+        "temp_c": 88.0,
+        "detail": "raw=tion 5.\n\n3. **Conclusion:**\n   - The person at the fourth position is Chi.\n\n\\[\n\\boxed{\\text{Chi}}\n\\]"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 9.04,
+        "tps": 10.69,
+        "tokens": 19,
+        "temp_c": 88.0,
+        "detail": "KQ: 138 GB/s | Không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Qwen2.5-7B-Q4_K_M",
+    "skipped": false,
+    "passed": 4,
+    "total": 8,
+    "avg_tps": 8.61,
+    "avg_wall_s": 18.13,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 18.29,
+        "tps": 8.71,
+        "tokens": 136,
+        "temp_c": 89.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 17.93,
+        "tps": 8.65,
+        "tokens": 137,
+        "temp_c": 90.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": false,
+        "wall_s": 32.61,
+        "tps": 8.55,
+        "tokens": 256,
+        "temp_c": 89.0,
+        "detail": "raw=- Lượng nước chảy từ vòi A trong 1,5 giờ: \\( 1,5 \\times \\frac{1}{6} = \\frac{1,5}{6} = \\frac{1}{4} \\) bể.\n   - Lượng nước"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 31.56,
+        "tps": 8.58,
+        "tokens": 256,
+        "temp_c": 90.0,
+        "detail": "raw=there are 300 numbers divisible by 3.\n\n2. **Count numbers divisible by 5:**\n   - The smallest number in the range 100 to"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": false,
+        "wall_s": 16.3,
+        "tps": 8.66,
+        "tokens": 109,
+        "temp_c": 100.0,
+        "detail": "{\"customer\": \"Anh Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 530000"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": false,
+        "wall_s": 9.9,
+        "tps": 8.63,
+        "tokens": 51,
+        "temp_c": 88.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 2, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 12.43,
+        "tps": 8.48,
+        "tokens": 77,
+        "temp_c": 96.0,
+        "detail": "got=chi"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 6.06,
+        "tps": 8.63,
+        "tokens": 13,
+        "temp_c": 89.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  },
+  {
+    "name": "Qwen3.5-9B-OV-INT4-MTP2-NoThink",
+    "skipped": false,
+    "passed": 6,
+    "total": 8,
+    "avg_tps": 11.27,
+    "avg_wall_s": 19.74,
+    "tasks": [
+      {
+        "task_id": "code_intervals",
+        "category": "code",
+        "passed": true,
+        "wall_s": 31.83,
+        "tps": 10.79,
+        "tokens": 185,
+        "temp_c": 88.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "code_lru",
+        "category": "code",
+        "passed": true,
+        "wall_s": 20.83,
+        "tps": 12.22,
+        "tokens": 218,
+        "temp_c": 87.0,
+        "detail": "OK"
+      },
+      {
+        "task_id": "math_pipes",
+        "category": "math",
+        "passed": false,
+        "wall_s": 26.89,
+        "tps": 10.5,
+        "tokens": 256,
+        "temp_c": 89.0,
+        "detail": "raw=left( \\frac{1}{6} + \\frac{1}{4} \\right) \\times 1,5 $$\n\nTính tổng tốc độ:\n$$ \\frac{1}{6} + \\frac{1}{4} = \\frac{2}{12} + \\"
+      },
+      {
+        "task_id": "math_combinatorics",
+        "category": "math",
+        "passed": false,
+        "wall_s": 24.49,
+        "tps": 11.14,
+        "tokens": 256,
+        "temp_c": 94.0,
+        "detail": "raw=ction $A \\cap B$ is exactly the set $C$.\n\nWe want to find the size of the set $(A \\cup B) \\setminus C$.\nUsing set theory"
+      },
+      {
+        "task_id": "json_invoice",
+        "category": "json",
+        "passed": true,
+        "wall_s": 13.81,
+        "tps": 12.56,
+        "tokens": 118,
+        "temp_c": 87.0,
+        "detail": "{\"customer\": \"Minh\", \"items\": [{\"name\": \"bàn phím\", \"qty\": 2, \"unit_price\": 150000}, {\"name\": \"chuột\", \"qty\": 1, \"unit_price\": 220000}], \"total_vnd\": 490000, \"u"
+      },
+      {
+        "task_id": "json_logs",
+        "category": "json",
+        "passed": true,
+        "wall_s": 10.46,
+        "tps": 12.64,
+        "tokens": 62,
+        "temp_c": 93.0,
+        "detail": "{\"service\": \"auth-gateway\", \"error_count\": 3, \"highest_severity\": \"CRITICAL\", \"unique_codes\": [\"E429\", \"E503\"]}"
+      },
+      {
+        "task_id": "vi_logic_order",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 22.71,
+        "tps": 11.15,
+        "tokens": 220,
+        "temp_c": 87.0,
+        "detail": "raw=, Chi không được đứng cuối hàng (vị trí 5), nên Chi buộc phải đứng ở vị trí 4.\n    *   Vị trí 4: Chi"
+      },
+      {
+        "task_id": "vi_rag_constraint",
+        "category": "vietnamese",
+        "passed": true,
+        "wall_s": 6.91,
+        "tps": 9.12,
+        "tokens": 15,
+        "temp_c": 86.0,
+        "detail": "KQ: 138 GB/s | không đủ"
+      }
+    ]
+  }
+]

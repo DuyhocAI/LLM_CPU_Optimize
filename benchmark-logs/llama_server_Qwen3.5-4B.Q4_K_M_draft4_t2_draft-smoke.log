@@ -1,0 +1,36 @@
+0.00.000.910 I srv  llama_server: initializing ...
+0.00.003.333 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.003.425 I srv  init_listene: The UI is disabled
+0.00.003.426 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.003.481 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.004.932 I srv    load_model: loading model '/home/duynab/Opt/models/qwen35-4b-mtp-gguf/Qwen3.5-4B.Q4_K_M.gguf'
+0.00.567.385 W model has unused tensor blk.32.attn_norm.weight (size = 10240 bytes) -- ignoring
+0.00.567.390 W model has unused tensor blk.32.post_attention_norm.weight (size = 10240 bytes) -- ignoring
+0.00.567.397 W model has unused tensor blk.32.attn_q.weight (size = 11796480 bytes) -- ignoring
+0.00.567.400 W model has unused tensor blk.32.attn_k.weight (size = 1474560 bytes) -- ignoring
+0.00.567.402 W model has unused tensor blk.32.attn_v.weight (size = 2150400 bytes) -- ignoring
+0.00.567.410 W model has unused tensor blk.32.attn_output.weight (size = 5898240 bytes) -- ignoring
+0.00.567.412 W model has unused tensor blk.32.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.567.414 W model has unused tensor blk.32.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.567.417 W model has unused tensor blk.32.ffn_gate.weight (size = 13271040 bytes) -- ignoring
+0.00.567.419 W model has unused tensor blk.32.ffn_down.weight (size = 19353600 bytes) -- ignoring
+0.00.567.422 W model has unused tensor blk.32.ffn_up.weight (size = 13271040 bytes) -- ignoring
+0.00.567.425 W model has unused tensor blk.32.nextn.eh_proj.weight (size = 7372800 bytes) -- ignoring
+0.00.567.428 W model has unused tensor blk.32.nextn.enorm.weight (size = 10240 bytes) -- ignoring
+0.00.567.430 W model has unused tensor blk.32.nextn.hnorm.weight (size = 10240 bytes) -- ignoring
+0.00.567.437 W model has unused tensor blk.32.nextn.shared_head_norm.weight (size = 10240 bytes) -- ignoring
+0.01.536.724 I cmn          init: llama threadpool init, n_threads = 6
+0.01.642.704 I common_speculative_init_result: loading draft model '/home/duynab/Opt/models/qwen35-0.8b-gguf/Qwen3.5-0.8B.Q4_K_M.gguf'
+0.02.379.681 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+0.02.446.033 I srv  server_run_i: model loaded
+0.02.446.084 I srv  server_on_li: listening on http://127.0.0.1:8104
+0.03.013.285 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.03.013.328 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.11.819.764 I slot print_timing: id  0 | task 0 | prompt eval time =    2653.02 ms /   151 tokens (   17.57 ms per token,    56.92 tokens per second)
+0.11.819.767 I slot print_timing: id  0 | task 0 |        eval time =    6153.36 ms /    64 tokens (   97.67 ms per token,    10.24 tokens per second)
+0.11.819.767 I slot print_timing: id  0 | task 0 |       total time =    8806.38 ms /   215 tokens
+0.11.819.770 I slot print_timing: id  0 | task 0 |    graphs reused =         12
+0.11.819.770 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.11.819.775 I slot print_timing: id  0 | task 0 | draft acceptance = 0.60317 (   38 accepted /    63 generated), mean len =  3.38
+0.11.819.820 I slot      release: id  0 | task 0 | stop processing: n_tokens = 214, truncated = 0
+0.11.820.687 I srv    operator(): operator(): cleaning up before exit...

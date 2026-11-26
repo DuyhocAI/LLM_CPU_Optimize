@@ -1,0 +1,35 @@
+[
+  {
+    "variant": "baseline",
+    "repetition": 1,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 11.871676339590143,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  },
+  {
+    "variant": "baseline",
+    "repetition": 2,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 12.187416751306834,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  },
+  {
+    "variant": "baseline",
+    "repetition": 3,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": null,
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 12.22934273830776,
+    "draft_tokens": null,
+    "accepted_draft_tokens": null
+  }
+]

@@ -1,0 +1,29 @@
+# Python & virtual environments
+.venv/
+.venv-openvino/
+.venv-auto-round/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local model weights, caches, and extracted runtimes
+models/
+.ov_cache/
+.localdeps/
+*.gguf
+*.bin
+*.blob
+*.safetensors
+*.deb
+*.tar.*
+
+# Nested external repositories and build artifacts
+llama.cpp/
+ik_llama.cpp/
+external-bitforge/
+external-bitnet/
+build/
+build-*/
+
+# Compiled benchmark binaries
+benchmark-logs/stream

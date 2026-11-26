@@ -1,0 +1,35 @@
+[
+  {
+    "variant": "mtp2_omp",
+    "repetition": 1,
+    "model": "/home/duynab/.cache/huggingface/hub/models--bartowski--Qwen_Qwen3.5-9B-GGUF/blobs/a44b0e06af0c97cece312f6dca52b3639d038d1a74a2e194b22e159f9ccdbb21",
+    "draft_model": null,
+    "prompt_tokens": 476,
+    "generated_tokens": 128,
+    "tokens_per_second": 7.020361702301727,
+    "draft_tokens": 112,
+    "accepted_draft_tokens": 70
+  },
+  {
+    "variant": "mtp2_omp",
+    "repetition": 2,
+    "model": "/home/duynab/.cache/huggingface/hub/models--bartowski--Qwen_Qwen3.5-9B-GGUF/blobs/a44b0e06af0c97cece312f6dca52b3639d038d1a74a2e194b22e159f9ccdbb21",
+    "draft_model": null,
+    "prompt_tokens": 476,
+    "generated_tokens": 128,
+    "tokens_per_second": 6.833375562159477,
+    "draft_tokens": 114,
+    "accepted_draft_tokens": 69
+  },
+  {
+    "variant": "mtp2_omp",
+    "repetition": 3,
+    "model": "/home/duynab/.cache/huggingface/hub/models--bartowski--Qwen_Qwen3.5-9B-GGUF/blobs/a44b0e06af0c97cece312f6dca52b3639d038d1a74a2e194b22e159f9ccdbb21",
+    "draft_model": null,
+    "prompt_tokens": 476,
+    "generated_tokens": 128,
+    "tokens_per_second": 6.480886691443046,
+    "draft_tokens": 114,
+    "accepted_draft_tokens": 69
+  }
+]

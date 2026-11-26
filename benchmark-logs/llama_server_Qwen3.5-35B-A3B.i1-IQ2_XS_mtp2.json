@@ -1,0 +1,35 @@
+[
+  {
+    "variant": "mtp",
+    "repetition": 1,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": "/home/duynab/Opt/models/qwen35-35b-mtp/mtp-Q4_K_M.gguf",
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 7.496012505001522,
+    "draft_tokens": 109,
+    "accepted_draft_tokens": 72
+  },
+  {
+    "variant": "mtp",
+    "repetition": 2,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": "/home/duynab/Opt/models/qwen35-35b-mtp/mtp-Q4_K_M.gguf",
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 8.985732920244335,
+    "draft_tokens": 109,
+    "accepted_draft_tokens": 72
+  },
+  {
+    "variant": "mtp",
+    "repetition": 3,
+    "model": "/home/duynab/.cache/huggingface/hub/models--mradermacher--Qwen3.5-35B-A3B-i1-GGUF/blobs/327eb5f81642d109cd4686a6306eb71e5f6921c75f85105c2c17cb2654311b16",
+    "draft_model": "/home/duynab/Opt/models/qwen35-35b-mtp/mtp-Q4_K_M.gguf",
+    "prompt_tokens": 151,
+    "generated_tokens": 128,
+    "tokens_per_second": 9.33827511911448,
+    "draft_tokens": 109,
+    "accepted_draft_tokens": 72
+  }
+]

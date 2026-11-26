@@ -1,0 +1,42 @@
+{
+  "benchmark": "STREAM 5.10",
+  "source": "https://github.com/jeffhammond/STREAM",
+  "compile": "gcc -O3 -fopenmp -DSTREAM_ARRAY_SIZE=16000000 -DNTIMES=10",
+  "compiler": "GCC 13.3.0",
+  "array_size_elements": 16000000,
+  "memory_per_array_MiB": 122.1,
+  "total_memory_MiB": 366.2,
+  "runs": [
+    {
+      "threads": 6,
+      "affinity": "OMP_PROC_BIND=close OMP_PLACES=cores",
+      "best_rate_MB_s": {
+        "Copy": 42125.7,
+        "Scale": 38543.4,
+        "Add": 40247.2,
+        "Triad": 40341.0
+      }
+    },
+    {
+      "threads": 14,
+      "affinity": "OMP_PROC_BIND=close OMP_PLACES=cores",
+      "best_rate_MB_s": {
+        "Copy": 30465.1,
+        "Scale": 29629.5,
+        "Add": 32193.6,
+        "Triad": 31542.9
+      }
+    },
+    {
+      "threads": 20,
+      "affinity": "OMP_PROC_BIND=close OMP_PLACES=threads",
+      "best_rate_MB_s": {
+        "Copy": 31083.3,
+        "Scale": 28972.3,
+        "Add": 29915.9,
+        "Triad": 31073.1
+      }
+    }
+  ],
+  "caveat": "Synthetic sustained-bandwidth diagnostic, not a direct measure of bytes transferred per LLM token."
+}

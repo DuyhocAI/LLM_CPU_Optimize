@@ -1,0 +1,15 @@
+[Unit]
+Description=Local Qwen3.5 OpenVINO OpenAI-Compatible API Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/duynab/Opt
+ExecStart=/home/duynab/Opt/run_qwen35_service.sh --no-thinking
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
